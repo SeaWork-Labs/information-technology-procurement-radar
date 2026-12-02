@@ -1,0 +1,18 @@
+version: "3.1.1"
+display_name: "保标·信息化招采天眼"
+display_name_en: "Information Technology Procurement Radar"
+short_description: "筛选政企软件、系统集成、云数据、安全与运维采购线索"
+description: "检索跨行业信息化采购公告，覆盖软件平台、系统集成、云与数据服务、网络安全、软硬件基础设施和运维服务。默认全国近30天先看首页，区分采购意向、招标、变更和中标结果，保留范围、预算口径、节点及原文依据。"
+default_prompt: "使用 $information-technology-procurement-radar 检索信息化招采线索，默认全国近30天先看第1页，按软件、系统集成、云数据、安全、硬件和运维分类，提取采购主体、项目范围、预算口径、资格节点和原文链接；未披露或未核验项明确标注。"
+examples_zh:
+  - "查全国近30天软件平台、信息系统建设和系统集成招标公告，先看首页，整理采购主体、项目范围、预算口径、截止节点和原文链接。"
+  - "筛选广东云服务、数据治理和网络安全采购项目，区分采购意向、招标公告、变更和中标结果，并标出需核验的资格条件。"
+  - "把这批信息化公告按软件开发、系统集成、云资源、网络安全、软硬件采购和运维服务分类，说明纳入依据与待核验项。"
+examples_en:
+  - "Find nationwide software-platform, information-system, and integration tenders from the past 30 days; show the first page with buyer, scope, budget basis, deadlines, and source links."
+  - "Screen Guangdong cloud, data-governance, and cybersecurity procurement notices, distinguishing intentions, tenders, amendments, and awards while flagging eligibility to verify."
+  - "Classify these IT notices into software development, integration, cloud resources, cybersecurity, hardware/software procurement, and operations; explain inclusion and verification gaps."
+interface:
+  display_name: "保标·信息化招采天眼"
+  short_description: "筛选政企软件、系统集成、云数据、安全与运维采购线索"
+  default_prompt: "使用 $information-technology-procurement-radar 检索信息化招采线索，默认全国近30天先看第1页，分类整理范围、预算、节点和来源链接。"
